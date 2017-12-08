@@ -3,7 +3,7 @@ Welcome to the Lokaverkefni-for-vef wiki!
 Höfundur:
 Sandra Dögg Kristmundsdóttir
 
-Myndband:
+Myndband: https://www.youtube.com/watch?v=1xkJY4j4P7o
 
 Heroku:
 https://sandralok.herokuapp.com/
