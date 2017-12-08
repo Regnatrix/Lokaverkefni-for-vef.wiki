@@ -3,6 +3,11 @@ Welcome to the Lokaverkefni-for-vef wiki!
 Höfundur:
 Sandra Dögg Kristmundsdóttir
 
+Myndband:
+
+Heroku:
+https://sandralok.herokuapp.com/
+
 Lýsing
 Fyrir lokaverkefnið í vefforritun (VEFÞ2VF05CU) og forritun (FORR2HF05CU) á þessari önn ákvað ég að gera vefsíðu með wow sölusíðu og tölvuleikjaáhuga mínum með youtube og twitch.
 
